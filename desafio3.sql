@@ -1,0 +1,1 @@
+select t1."Ticker Symbol" from securities as t1 left join prices as t2 on t1."Ticker Symbol" = t2.symbol where t2.symbol IS NULL

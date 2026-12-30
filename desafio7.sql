@@ -1,0 +1,1 @@
+select count(DISTINCT t1."Ticker symbol"),count(DISTINCT t2."symbol"), count(DISTINCT t3."Ticker symbol") from fundamentals as t1 join prices as t2  on t1."Ticker symbol" = t2."symbol" join securities as t3 on t2."symbol" = t3."Ticker symbol";

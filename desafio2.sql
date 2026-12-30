@@ -1,0 +1,1 @@
+select t1."Ticker Symbol" from securities as t1 left join fundamentals as t2 on t1."Ticker Symbol" = t2."Ticker Symbol" where t2."Ticker Symbol" IS NULL
